@@ -1,0 +1,465 @@
+/* =========================================================
+   SELENE STATION — styles.css
+   CP1520 Web Development · Project
+   Student: Mitchell Pearcey
+
+   TODO [2.1][2.4] In 2–3 sentences, explain what "cascading" means:
+
+   The term cascading in CSS refers to the priority system that browsers use when multiple style rules are in conflict. 
+   Such as when If more than one rule applies to the same property on the same element. If two rules are in conflict, the winner is picked by origin and importance (like !important declarations) , 
+   then by selector specificity. For example, inline styles beat ID selectors, ID selectors beat class selectors, and class selectors beat element selectors. If both rules are equally important and specific,
+    the rule that appears last in the CSS wins.
+   ========================================================= */
+
+@font-face {
+  font-family: "Orbitron";
+  src: url("../fonts/orbitron-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Orbitron";
+  src: url("../fonts/orbitron-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Orbitron";
+  src: url("../fonts/orbitron-latin-900-normal.woff2") format("woff2");
+  font-weight: 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-latin-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+:root {
+  --space: #0b0814;    
+  --panel: #17112a;    
+  --panel-2: #221a3d;  
+  --line: #3b3066;     
+  --text: #efeaf7;   
+  --muted: #aaa0c6;    
+  --cyan: #8fd3ff;    
+  --yellow: #ffc857;   
+  --pink: #ff7aa8;     
+  --green: #9be38a;    
+  --radius: 14px;
+  --wrap: 1120px;
+}
+
+
+html {
+  scroll-padding-top: 100px; 
+}
+
+body {
+  margin: 0;
+  background: var(--space) url("../images/stars-bg.jpg") center / cover fixed;
+  color: var(--text);
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+  letter-spacing: 0.01em;
+}
+
+h1, h2, h3 {
+  font-family: "Orbitron", Arial, sans-serif;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2.6rem;
+  font-weight: 900;
+}
+
+h2 {
+  font-size: 1.6rem;
+  color: var(--cyan);
+}
+
+h3 {
+  font-size: 1.1rem;
+  color: var(--yellow);
+  word-spacing: 0.2em;
+}
+
+a {
+  color: var(--cyan);
+}
+
+a:hover,
+a:focus {
+  color: var(--yellow);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+hr {
+  border: 0;
+  height: 2px;
+  background: linear-gradient(to right, transparent, var(--pink), transparent);
+  margin: 3rem 0;
+}
+
+.wrap {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.panel {
+  background: rgba(23, 17, 42, 0.9);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 32px;
+  margin: 32px 0;
+}
+
+
+.panel::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(11, 8, 20, 0.95);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 76px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--text);
+  font-family: "Orbitron", Arial, sans-serif;
+  font-weight: 900;
+  letter-spacing: 0.15em;
+}
+
+.brand span {
+  color: var(--yellow);
+}
+
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 6px;
+}
+
+.main-nav a {
+  display: block;
+  border-radius: 999px;
+  padding: 6px 16px;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.main-nav a:hover,
+.main-nav a:focus {
+  background: var(--cyan);
+  color: var(--space);
+}
+
+.main-nav a.current {
+  background: var(--yellow);
+  color: var(--space);
+}
+
+
+.eyebrow {
+  font-family: "Orbitron", Arial, sans-serif;
+  font-weight: 500;
+  color: var(--pink);
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  font-size: 0.85rem;
+}
+
+.banner {
+  background: linear-gradient(to bottom, rgba(11, 8, 20, 0.6), var(--space)),
+              url("../images/hero-earthrise.jpg") center / cover;
+  padding: 72px 0 40px;
+}
+
+
+.toc {
+  background: var(--panel-2);
+  padding: 20px 32px;
+}
+
+.toc ol {
+  list-style-type: upper-roman;
+}
+
+.timeline {
+  position: relative;
+  border-left: 2px dashed var(--line);
+  padding-left: 36px;
+}
+
+.timeline dt {
+  position: relative;
+  font-weight: 600;
+  color: var(--yellow);
+}
+
+
+.timeline dt::before {
+  content: "";
+  position: absolute;
+  left: -44px;
+  top: 6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--pink);
+  box-shadow: 0 0 10px var(--pink);
+}
+
+.timeline dd {
+  margin: 0 0 16px;
+}
+
+.crew {
+  list-style: square;
+}
+
+.crew ol {
+  list-style-type: lower-alpha;
+}
+
+.crew ul {
+  list-style-type: circle;
+}
+
+pre.log {
+  background: #05030a;
+  color: var(--green);
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow-x: auto;
+}
+
+.url-anatomy {
+  font-family: "Courier New", monospace;
+  font-size: 1.1rem;
+  overflow-wrap: anywhere;
+}
+
+.url-anatomy .protocol { color: var(--pink); }
+.url-anatomy .domain { color: var(--cyan); }
+.url-anatomy .path { color: var(--yellow); }
+.url-anatomy .fragment { color: var(--green); }
+
+.url-parts dt {
+  font-weight: 600;
+}
+
+.back-top {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+.map-figure {
+  margin: 0;
+  overflow-x: auto;
+}
+
+.map-figure img {
+  display: block;
+  max-width: none;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--panel-2);
+  border-radius: var(--radius);
+  padding: 8px 16px;
+  margin-bottom: 16px;
+}
+
+.status strong {
+  color: var(--green);
+}
+
+.zones {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 18px;
+}
+
+.zone {
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+
+.zone:target {
+  border-color: var(--yellow);
+  box-shadow: 0 0 20px rgba(255, 200, 87, 0.5);
+}
+
+.zone .secret {
+  display: none;
+  color: var(--pink);
+}
+
+.zone:hover .secret,
+.zone:target .secret {
+  display: block;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.postcards {
+  position: relative;
+  height: 330px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.postcards img {
+  position: absolute;
+  width: 340px;
+  border: 10px solid #fff;
+}
+
+.postcards img:nth-child(1) {
+  left: 0;
+  top: 0;
+  z-index: 1;
+  transform: rotate(-5deg);
+}
+
+.postcards img:nth-child(2) {
+  left: 150px;
+  top: 40px;
+  z-index: 2;
+}
+
+.postcards img:nth-child(3) {
+  left: 300px;
+  top: 80px;
+  z-index: 3;
+  transform: rotate(5deg);
+}
+
+.postcards img:hover,
+.postcards img:focus {
+  z-index: 10;
+}
+
+.site-footer {
+  margin-top: 48px;
+  padding: 32px 0;
+  background: #05030a;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
+
+.site-footer .wrap {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+@media (max-width: 760px) {
+  html {
+    scroll-padding-top: 16px;
+  }
+
+  .site-header {
+    position: static;
+  }
+
+  .site-header .wrap {
+    flex-direction: column;
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+
+  .main-nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  h1 {
+    font-size: 1.9rem;
+  }
+
+  .zones {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .panel {
+    padding: 20px;
+  }
+
+  .postcards {
+    height: auto;
+  }
+
+  .postcards img {
+    position: static;
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 16px;
+  }
+
+  .postcards img:nth-child(1),
+  .postcards img:nth-child(2),
+  .postcards img:nth-child(3) {
+    transform: none;
+  }
+}

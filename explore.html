@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive cross-section map of Selene Station's six habitat zones.">
+  <meta name="keywords" content="Moon, lunar base, space habitat, residency, Selene Station">
+  <meta name="author" content="YOUR NAME">
+  <title>Explore | Selene Station</title>
+
+
+  <link rel="icon" href="images/favicon.png" type="image/png">
+
+
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="mission.html">
+        <img src="images/logo.png" alt="Selene Station logo" width="52" height="52">
+        SELENE <span>STATION</span>
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="mission.html">Mission</a></li>
+          <li><a href="explore.html" class="current" aria-current="page">Explore</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="banner">
+      <div class="wrap">
+        <p class="eyebrow">Station tour</p>
+        <h1>Explore the station</h1>
+        <p>Click any numbered zone on the map to jump to its description.</p>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="panel">
+        <h2>Station map</h2>
+        <div class="status">
+          <img src="images/beacon.gif" alt="Blinking status beacon" width="64" height="64">
+          <p>Station status: <strong>ONLINE</strong> &middot; all six zones pressurised</p>
+        </div>
+        <figure class="map-figure">
+          <img src="images/station-map.png" alt="Cross-section map of Selene Station showing six numbered zones" width="1000" height="560" usemap="#station-map">
+          <figcaption>Cross-section of Selene Station. Each numbered zone is a clickable hotspot.</figcaption>
+        </figure>
+        <map name="station-map">
+          <area shape="rect" coords="40,165,235,395" href="#zone-docking" alt="1. Docking Port">
+          <area shape="rect" coords="245,220,398,395" href="#zone-hab-ring" alt="2. Hab Ring">
+          <area shape="circle" coords="500,300,100" href="#zone-dome" alt="3. Observation Dome">
+          <area shape="rect" coords="615,115,795,395" href="#zone-lab" alt="4. Research Lab">
+          <area shape="poly" coords="810,395,980,395,960,210,830,210" href="#zone-greenhouse" alt="5. Greenhouse">
+          <area shape="rect" coords="325,425,675,525" href="#zone-shelter" alt="6. Regolith Shelter">
+        </map>
+      </section>
+
+
+      <section class="panel">
+        <h2>The six zones</h2>
+        <div class="zones">
+          <article class="zone" id="zone-docking">
+            <h3>1. Docking Port</h3>
+            <p>Landers touch down here every nine days. Dust is blown off every arrival in the dust-lock.</p>
+            <p class="hint">Hover, or click its hotspot, for a classified detail</p>
+            <p class="secret">The pad can take two landers at once &mdash; if the pilots are good.</p>
+          </article>
+          <article class="zone" id="zone-hab-ring">
+            <h3>2. Hab Ring</h3>
+            <p>Twenty-four private pods arranged in a ring around a shared lounge and galley.</p>
+            <p class="hint">Hover, or click its hotspot, for a classified detail</p>
+            <p class="secret">Pod 17 has the best window. Ask nicely.</p>
+          </article>
+          <article class="zone" id="zone-dome">
+            <h3>3. Observation Dome</h3>
+            <p>A glass dome with a 180&deg; view of the sky. Home of Friday-night Earthrise parties.</p>
+            <p class="hint">Hover, or click its hotspot, for a classified detail</p>
+            <p class="secret">The dome glass is 30 cm thick and still the quietest place on the station.</p>
+          </article>
+          <article class="zone" id="zone-lab">
+            <h3>4. Research Lab</h3>
+            <p>Geology, biology and astronomy labs, linked to a deep-space radio dish.</p>
+            <p class="hint">Hover, or click its hotspot, for a classified detail</p>
+            <p class="secret">The freezer holds core samples older than the Himalayas.</p>
+          </article>
+          <article class="zone" id="zone-greenhouse">
+            <h3>5. Greenhouse</h3>
+            <p>Forty crops under LED light. Feeds every resident three fresh meals a day.</p>
+            <p class="hint">Hover, or click its hotspot, for a classified detail</p>
+            <p class="secret">Strawberries grow 20% bigger in low gravity.</p>
+          </article>
+          <article class="zone" id="zone-shelter">
+            <h3>6. Regolith Shelter</h3>
+            <p>A bunker under the surface for solar storms. Every resident can reach it in 90 seconds.</p>
+            <p class="hint">Hover, or click its hotspot, for a classified detail</p>
+            <p class="secret">It doubles as the station cinema.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Postcards from Selene</h2>
+        <p>Hover a postcard, or Tab to it, to bring it to the front.</p>
+        <div class="postcards">
+          <img src="images/module-pod.jpg" alt="Postcard of a Hab Pod" width="800" height="500" tabindex="0">
+          <img src="images/module-lab.jpg" alt="Postcard of the Research Lab" width="800" height="500" tabindex="0">
+          <img src="images/module-greenhouse.jpg" alt="Postcard of the Greenhouse" width="800" height="500" tabindex="0">
+        </div>
+      </section>
+    </div>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <p>&copy; 2070 Selene Station Residency Authority &mdash; Mare Tranquillitatis, The Moon</p>
+        <p>Fictional website built for CP1520 Web Development by <strong>YOUR NAME</strong>.</p>
+      </div>
+      <nav aria-label="Footer">
+        <p><a href="https://www.nasa.gov/humans-in-space/artemis/" target="_blank" rel="noopener">Real lunar missions: NASA Artemis</a></p>
+        <p><a href="#top">Back to top &uarr;</a></p>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

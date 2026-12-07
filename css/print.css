@@ -1,0 +1,67 @@
+@page {
+  margin: 2cm;
+}
+
+* {
+  background: transparent !important;
+  color: #000 !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+body {
+  background: #fff !important;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 12pt;
+}
+
+.main-nav,
+.back-top,
+.status,
+.postcards,
+.site-footer a[href="#top"] {
+  display: none !important;
+}
+
+.site-header {
+  position: static;
+  border-bottom: 2px solid #000;
+}
+
+.banner {
+  background-image: none !important;
+  min-height: 0;
+}
+
+.wrap {
+  padding: 0;
+}
+
+.panel {
+  border: 1px solid #999;
+  padding: 12px;
+}
+
+a[href^="http"]::after {
+  content: " (" attr(href) ")";
+  font-size: 9pt;
+}
+
+pre.log,
+.map-figure {
+  max-height: none;
+  overflow: visible;
+}
+
+.map-figure img {
+  max-width: 100%;
+}
+
+figure,
+.zone {
+  page-break-inside: avoid;
+}
+
+h2 {
+  page-break-after: avoid;
+}
